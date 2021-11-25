@@ -11,9 +11,12 @@ Implemented
   - Set variable value (Set the value of a system variable)
   - Virtual key (Press a virtual key from CCU/Homegear or simulate keypress)
 
+Missing:
+- TLS can be configures, but it is untested, and i doubt it is working!
 
 Entity Support
 - Binary_Sensor
+- Button (with 2021.12)
 - Climate
 - Cover
 - Light
