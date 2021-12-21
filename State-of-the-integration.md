@@ -9,15 +9,14 @@ Implemented
 - Services:
   - Put paramset (Call to putParamset in the RPC XML interface)
   - Set device value (Set the value of a node)
-  - Set install mode (Enable the install mode)
   - Set variable value (Set the value of a system variable)
-  - Virtual key (Press a virtual key from CCU/Homegear or simulate keypress)
+  - ~~Virtual key (Press a virtual key from CCU/Homegear or simulate keypress)~~ Not need. Replaced by button entities.
 - Supports TLS to CCU/Homegear for Json and XMLRPC
 
 
 Entity Support
 - Binary_Sensor
-- Button (with 2021.12)
+- Button
 - Climate
 - Cover
 - Light
