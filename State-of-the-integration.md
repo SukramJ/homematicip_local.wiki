@@ -10,7 +10,7 @@ Implemented
   - Put paramset (Call to putParamset in the RPC XML interface)
   - Set device value (Set the value of a node)
   - Set variable value (Set the value of a system variable)
-  - ~~Virtual key (Press a virtual key from CCU/Homegear or simulate keypress)~~ Not need. Replaced by button entities.
+  - ~~Virtual key (Press a virtual key from CCU/Homegear or simulate keypress)~~ Not needed. Replaced by button entities.
 - Supports TLS to CCU/Homegear for Json and XMLRPC
 
 
