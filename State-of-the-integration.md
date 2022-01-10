@@ -15,6 +15,7 @@ Implemented
   - Enable climate away mode by duration
   - Disable climate away mode
   - Export device definition (Can be used to support integration of new devices)
+  - Delete Device (Deletes a device from HA, but not from CCU)
 - Supports TLS to CCU/Homegear for Json and XMLRPC
 
 
