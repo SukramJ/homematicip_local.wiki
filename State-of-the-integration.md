@@ -13,7 +13,7 @@ Implemented
   - Export device definition (Can be used to support integration of new devices)
   - Delete Device (Deletes a device from HA, but not from CCU). Can be used, if a device has been renamed in CCU.
 - Supports TLS to CCU/Homegear for Json and XMLRPC
-- Assign area, if room in CCU is used.
+- Assign area in HA, if room in CCU is used.
   This works, if a homematic device is assigned to a single room in CCU. Multiple channels can be assigned to the same room.
   If the device is assigned to multiple rooms, or nothing is set, then the area in HA will stay empty.
   This has no effect on existing area assignements.
