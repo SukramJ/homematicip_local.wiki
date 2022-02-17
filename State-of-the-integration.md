@@ -12,6 +12,8 @@ Implemented
   - Disable climate away mode
   - Export device definition (Can be used to support integration of new devices)
   - Delete Device (Deletes a device from HA, but not from CCU). Can be used, if a device has been renamed in CCU.
+  - Delete Cache
+  - Turn on siren
 - Supports TLS to CCU/Homegear for Json and XMLRPC
 - Assign area in HA, if room in CCU is used.
   This works, if a homematic device is assigned to a single room in CCU. Multiple channels can be assigned to the same room.
@@ -29,4 +31,5 @@ Entity Support
 - Sensor
 - Number
 - Select
+- Siren
 - Switch
