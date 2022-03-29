@@ -45,7 +45,8 @@ Read these steps carefully **before** you start. If you don't know what is meant
 * Activate all Sysvars in Home Assistant (filter for sv_, will be deleted later)
 * Goto HACS and update Homematic(IP) Local
 
-* Goto to command line and execute the following commands in your config directory. Don't edit files in .`storage` folder manually.
+* Goto to command line and execute the following commands in your config directory. If you are using the Terminal Addon switch to folder `/config`.
+  Don't edit files in .`storage` folder manually.
   * Delete old custom_homematic folder:
 
     `rm -Rf custom_components/hahm`
