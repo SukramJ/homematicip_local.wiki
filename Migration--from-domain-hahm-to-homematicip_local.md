@@ -21,7 +21,7 @@ Of course we thank all our testers that have provided us with valuable feedback 
 ## Option 1 (Simpler, but this is a fresh installation of the component)
 * Create and download Home Assistant Backup
 * Delete Integration
-* Goto HACS and update Homematic(IP) Local
+* Go to HACS and update Homematic(IP) Local
 * Do the following in your config directory:
   * Delete old custom_homematic folder `custom_components/hahm`:
 
@@ -43,9 +43,9 @@ Read these steps carefully **before** you start. If you don't know what is meant
 
 * Create and download Home Assistant Backup
 * Activate all Sysvars in Home Assistant (filter for sv_, will be deleted later)
-* Goto HACS and update Homematic(IP) Local
+* Go to HACS and update Homematic(IP) Local
 
-* Goto to command line and execute the following commands in your config directory. If you are using the Terminal Addon switch to folder `/config`.
+* Go to the command line and execute the following commands in your config directory. If you are using the Terminal Addon switch to folder `/config`.
   Don't edit files in .`storage` folder manually.
   * Delete old custom_homematic folder:
 
