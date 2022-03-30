@@ -20,9 +20,11 @@ Of course we thank all our testers that have provided us with valuable feedback 
 
 ## Option 1 (Simpler, but this is a fresh installation of the component)
 * Create and download Home Assistant Backup
+* Users of [unignore](https://github.com/danielperna84/hahomematic/blob/devel/docs/unignore.md) should make a copy of their file.
 * Delete Integration
 * Go to HACS and update Homematic(IP) Local
 * Do the following in your config directory:
+
   * Delete old custom_homematic folder `custom_components/hahm`:
 
     or execute `rm -Rf custom_components/hahm`
@@ -42,6 +44,7 @@ This option will migrate the component without reinstalling. That should preserv
 Read these steps carefully **before** you start. If you don't know what is meant by each bulletpoint use Option 1. 
 
 * Create and download Home Assistant Backup
+* Users of [unignore](https://github.com/danielperna84/hahomematic/blob/devel/docs/unignore.md) should make a copy of their file.
 * Activate all Sysvars in Home Assistant (filter for sv_, will be deleted later)
 * Go to HACS and update Homematic(IP) Local
 
