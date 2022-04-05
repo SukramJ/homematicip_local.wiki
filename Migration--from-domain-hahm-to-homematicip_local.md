@@ -49,6 +49,8 @@ Read these steps carefully **before** you start. If you don't know what is meant
 * Activate all Sysvars in Home Assistant (filter for sv_, will be deleted later)
 * Go to HACS and update Homematic(IP) Local
 
+### Please be aware that changing the registry files directly (even with the sed command) is not officially supported by HA. In busy HA installations the files may be rewritten quite often from cache, so the changes might be lost again. Please make sure to instantly restart HA after the sed commands (e.g. with ha core restart) and check that the files do not contain "hahm" any more after the migration. If they do, you were probably not fast enough. To avoid strange side effects you need to restore your backup and try again.
+
 * Go to the command line and execute the following commands in your config directory. If you are using the Terminal Addon switch to folder `/config`.
   Don't edit files in .`storage` folder manually.
   * Delete old custom_homematic folder:
