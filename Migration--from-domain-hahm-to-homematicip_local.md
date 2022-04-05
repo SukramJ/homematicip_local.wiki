@@ -35,6 +35,7 @@ Of course we thank all our testers that have provided us with valuable feedback 
 * Restart Home Assistant
 * Add Integration
 * Check and reconfigure your scripts, automations, ...
+* If you use blueprints you need to [update](https://github.com/danielperna84/custom_homematic/tree/devel/blueprints/automation) them too.
 
 
 ## Option 2 (Advanced. Will migrate the component without reinstalling)
@@ -84,3 +85,4 @@ Click configure on your already configured integration, go thrugh the pages and 
 * Restart Home Assistant. The additional integration should now be gone.
 
 * Check and reconfigure your scripts, automations, ... . Only minor issue are expected here, because the used device_id has not changed.
+* If you use blueprints you need to [update](https://github.com/danielperna84/custom_homematic/tree/devel/blueprints/automation) them too.
