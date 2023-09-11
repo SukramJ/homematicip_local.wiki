@@ -1,6 +1,6 @@
 # Installation
 
-The new Homematic integration currently is available as a custom integration. It can either be installed manually, or using the [HACS](https://hacs.xyz/) integration. The latter method is preferred and what these instructions are based upon. Using HACS will also allow you to upgrade the integration later on.
+The new Homematic integration currently is available as a custom integration. It can either be installed manually, or using the [HACS](https://hacs.xyz/) integration. The latter method is preferred and what these instructions are based upon. Using HACS will also allow you to upgrade the integration later on. More detailed instructions can be found here: https://github.com/jens-maus/RaspberryMatic/wiki/HomeAssistant-Integration
 
 ## Installing HACS
 
