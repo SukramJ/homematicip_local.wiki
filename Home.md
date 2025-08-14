@@ -1,2 +1,2 @@
-Welcome to the custom_homematic wiki!
+Welcome to the Homematic(IP) Local wiki!
 
