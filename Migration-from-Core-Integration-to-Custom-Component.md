@@ -1,6 +1,6 @@
 # Introduction
 
-The migration from the [Core Integration](https://www.home-assistant.io/integrations/homematic/) to the [Custom Component](https://github.com/danielperna84/custom_homematic/) will require some manual steps. The biggest challenge is, that the entities for your devices will have different names. The exact steps might be dependent on your current setup. You can find a discussion on this topic here: https://github.com/danielperna84/hahomematic/discussions/881:
+The migration from the [Core Integration](https://www.home-assistant.io/integrations/homematic/) to the [Custom Component](https://github.com/sukramj/homematicip_local/) will require some manual steps. The biggest challenge is, that the entities for your devices will have different names. The exact steps might be dependent on your current setup. You can find a discussion on this topic here: https://github.com/sukramj/aiohomematic/discussions/881:
 
 # Migration
 
