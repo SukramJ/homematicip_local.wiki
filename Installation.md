@@ -8,7 +8,7 @@ In case you don't have HACS installed already, follow [their instructions](https
 
 ## Installing custom_homematic
 
-Once HACS is operational, you can follow [these instructions](https://hacs.xyz/docs/faq/custom_repositories) to add the repository for this custom integration. The Repository URL to add is: `https://github.com/danielperna84/custom_homematic`  
+Once HACS is operational, you can follow [these instructions](https://hacs.xyz/docs/faq/custom_repositories) to add the repository for this custom integration. The Repository URL to add is: `https://github.com/sukramj/homematicip_local`  
 With the repositoy added, you can then download a specific version of the custom integration. Choose the latest version available. You'll be notified, that a restart is necessary to complete the process. Perform the restart (of Home Assistant) to finish the installation.
 
 ## Configuring custom_homematic
