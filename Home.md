@@ -1,2 +1,2 @@
-Welcome to the Homematic(IP) Local wiki!
+Welcome to the Homematic(IP) Local for OpenCCU Wiki!
 
